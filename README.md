@@ -207,7 +207,7 @@ flowchart TD
 
 | 使用者登入 | 物品管理首頁 |
 | :---: | :---: |
-| <img src="screenshots/login.png" width="260"> | <img src="screenshots/dashboard.png" width="260"> |
+| <img src="screenshots/login.png" width="260"> | <img src="screenshots/dashboard.webp" width="260"> |
 
 ### 2. 新增與編輯物品
 
@@ -228,7 +228,7 @@ flowchart TD
 
 | 效期狀態 | 手機拍照與上傳 |
 | :---: | :---: |
-| <img src="screenshots/expiry-status.png" width="260"> | <img src="screenshots/photo-upload.png" width="260"> |
+| <img src="screenshots/expiry-status.webp" width="260"> | <img src="screenshots/photo-upload.png" width="260"> |
 
 ## 程式設計重點
 
